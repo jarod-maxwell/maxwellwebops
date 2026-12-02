@@ -53,6 +53,13 @@ const services = [
   <main>
     <!-- Hero Section -->
     <section class="hero">
+      <iframe
+        class="hero-bg"
+        src="https://backgrounds.supply/gradient-lab/embed#s=eyJtIjoic21va2UiLCJjIjpbIiNmZmZmZmYiLCIjZTVlOWZmIiwiI2IyYzNmYyIsIiNhYWJiZTMiLCIjZGRlM2VlIiwiIzAwMDAwMCIsIiMwMDAwMDAiLCIjMDAwMDAwIl0sIm8iOltbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXSxbMCwwXV0sIm4iOjMsImIiOjEsImsiOjEuMTUsInMiOjAuOSwiZyI6MC4xMjgsInAiOnsidV9kZW5zaXR5IjoyLjcsInVfb2N0YXZlcyI6NSwidV9jb250cmFzdDIiOjEuMTYsInVfc3BlZWQiOjAuMDYsInVfc3dpcmwiOjAuNn0sInYiOjIsInBsIjp7InQiOlswLDAuMjQ1LDFdLCJiIjowLjY0LCJoIjowLjYzfSwiZngiOnsiZ3QiOiJmaWxtIiwiZ3MiOjEuMjV9fQ"
+        aria-hidden="true"
+        tabindex="-1"
+        title=""
+      ></iframe>
       <div class="container hero-inner">
         <p class="eyebrow">Fort Wayne &amp; Northeast Indiana</p>
         <h1>Dependable web operations for local small businesses.</h1>
@@ -139,13 +146,28 @@ const services = [
 </BaseLayout>
 
 <style>
-  .hero {
+.hero {
+    position: relative;
+    overflow: hidden;
     background-color: var(--color-surface);
     border-bottom: 1px solid var(--color-border);
     padding-block: 4rem 4.5rem;
   }
 
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+    pointer-events: none;
+    z-index: 0;
+  }
+
   .hero-inner {
+    position: relative;
+    z-index: 1;
     max-width: 48rem;
   }
 
@@ -167,6 +189,11 @@ const services = [
     display: flex;
     flex-wrap: wrap;
     gap: 0.875rem;
+  }
+
+  .hero .btn-secondary {
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(4px);
   }
 
   .services-grid {
