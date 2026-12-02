@@ -13,6 +13,8 @@
     "context": "rm -f project-context.md && for f in AGENTS.md astro.config.mjs package.json src/layouts/*.astro src/styles/*.css src/pages/*.astro; do [ -f \"$f\" ] && printf '## File: %s\\n\\n```\\n' \"$f\" && cat \"$f\" && printf '\\n```\\n\\n'; done > project-context.md"
   },
   "dependencies": {
-    "astro": "^7.4.12"
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.4.12",
+    "typescript": "^6.0.3"
   }
 }

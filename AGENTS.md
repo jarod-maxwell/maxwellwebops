@@ -30,6 +30,10 @@
     - `about.astro` — Founder background, Practice Snapshot sidebar, 3 operating standards
     - `contact.astro` — Structured intake form + "What Happens Next" sidebar
     - `thanks.astro` — Post-submission confirmation page with embedded Cal.com booking
+    src/content.config.ts — Content Layer schema (blog collection with Web Hosting & DNS, Google Workspace, Local Visibility, and Data Hygiene categories)
+    - `src/content/blog/` — Markdown blog posts (draft: true excluded from production builds)
+    - `src/layouts/BlogPostLayout.astro` — Article wrapper with BlogPosting JSON-LD schema and .prose typography
+    - `src/pages/blog/` — index.astro (/blog listing) and [slug].astro (individual article pages)
 - **Layout Breakpoints:**
   - 4-card service grid uses a 2×2 layout (`repeat(2, minmax(0, 1fr))`), collapsing to 1 column at `max-width: 44rem`
   - 3-column principles/standards grids use `repeat(3, minmax(0, 1fr))`, collapsing to 1 column at `max-width: 48rem` / `52rem`
