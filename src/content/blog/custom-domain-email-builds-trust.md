@@ -8,7 +8,7 @@ draft: false
 
 *Imagine a Fort Wayne homeowner requests quotes from two local contractors for a $4,500 project. Two estimates land in their inbox that afternoon: one from **`quotes@fortwayneroofingco.com`** and another from **`summitcityroofing1984@gmail.com`**. Even if both companies do great work, the customer is far more likely to trust (and hire) the business that looks like an established operation instead of a side hustle.*
 
-*Beyond first impressions, there is a technical catch that ties directly into*[* *](/blog/spf-dkim-dmarc-explained/)[*our guide on SPF, DKIM, and DMARC*](/blog/spf-dkim-dmarc-explained/)*: you cannot publish DNS security records on a free **`@gmail.com`** address because Google owns **`gmail.com`**, not you. That means you have zero control over your domain's reputation, no way to stop someone from spoofing a lookalike Gmail address, and no clean way to keep customer conversations inside your business if an employee moves on.*
+*Beyond first impressions, there is a technical catch that ties directly into [our guide on SPF, DKIM, and DMARC](/blog/spf-dkim-dmarc-explained): you cannot publish DNS security records on a free `@gmail.com` address because Google owns `gmail.com`, not you. That means you have zero control over your domain's reputation, no way to stop someone from spoofing a lookalike Gmail address, and no clean way to keep customer conversations inside your business if an employee moves on.*
 
 *Setting up custom domain email on Google Workspace fixes both problems at once, without forcing you to learn complicated new software.*
 
@@ -34,7 +34,7 @@ Switching from `@gmail.com` to `@yourbusiness.com` sounds more technical than it
 
 - **The Same Familiar Inbox:** Setting up Google Workspace does not mean learning clunky new software. You and your team still use the exact same Gmail interface, mobile app, Google Drive, and Calendar you already know, just signed in under your business domain instead of a personal `@gmail.com` account.
 
-**> Tip:** You don't need a separate paid license for every address on your website. Google Workspace lets you create free role aliases (`quotes@`, `billing@`, `info@`) that deliver straight to your main inbox.
+> **Tip:** You don't need a separate paid license for every address on your website. Google Workspace lets you create free role aliases (`quotes@`, `billing@`, `info@`) that deliver straight to your main inbox.
 
 ### On a Tight Budget? Consider Zoho Mail as a Lean Alternative
 
@@ -62,7 +62,7 @@ Whether you go with Google Workspace or Zoho Mail, moving off a free `@gmail.com
 
 1. **Run a clean transition from your old ****@gmail.com**** inbox:** Import your existing contacts and past message history into your new inbox, then turn on automatic email forwarding and update your email signature on the old @gmail.com account so repeat customers and vendors smoothly update their address books without a single inquiry slipping through the cracks.
 
-**> Tip:** Leave email forwarding active on your old `@gmail.com` address for at least 60 to 90 days—and update your signature on that inbox—so repeat customers and vendors smoothly switch to your new `@yourbusiness.com` address without any lost messages.
+> **Tip:** Leave email forwarding active on your old `@gmail.com` address for at least 60 to 90 days—and update your signature on that inbox—so repeat customers and vendors smoothly switch to your new `@yourbusiness.com` address without any lost messages.
 
 ## When to Bring in a Second Set of Eyes
 
