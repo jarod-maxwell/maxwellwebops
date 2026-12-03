@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import founderPhoto from '../assets/jarod-maxwell.jpg';
 
 const standards = [
   {
@@ -53,6 +55,20 @@ const standards = [
         </div>
 
         <aside class="bio-sidebar" aria-label="Practice overview">
+          <figure class="founder-card">
+            <Image
+              src={founderPhoto}
+              alt="Jarod Maxwell, founder of Maxwell Web Ops in Fort Wayne, Indiana"
+              width={420}
+              height={420}
+              class="founder-photo"
+              loading="eager"
+            />
+            <figcaption class="founder-caption">
+              <strong>Jarod Maxwell</strong>
+              <span>Founder &amp; Principal Operator</span>
+            </figcaption>
+          </figure>
           <div class="sidebar-card">
             <h3>Practice Snapshot</h3>
             <dl class="snapshot-list">
@@ -204,6 +220,53 @@ const standards = [
 
     .standards-grid {
       grid-template-columns: 1fr;
+    }
+  }
+
+  .bio-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .founder-card {
+    margin: 0;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .founder-photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .founder-caption {
+    padding: 0.9rem 1.25rem;
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .founder-caption strong {
+    font-size: 0.975rem;
+    color: var(--color-text);
+  }
+
+  .founder-caption span {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 52rem) {
+    .founder-card {
+      max-width: 24rem;
     }
   }
 </style>
