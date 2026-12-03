@@ -3,7 +3,7 @@ title: "Stop Sending Quotes from @gmail.com: How Custom Domain Email Builds Trus
 description: "Why free @gmail.com addresses hurt small-business credibility—and how setting up @yourbusiness.com on Google Workspace protects your brand and customer relationships."
 pubDate: 2026-12-03
 category: "Google Workspace"
-draft: true
+draft: false
 ---
 
 *Imagine a Fort Wayne homeowner requests quotes from two local contractors for a $4,500 project. Two estimates land in their inbox that afternoon: one from **`quotes@fortwayneroofingco.com`** and another from **`summitcityroofing1984@gmail.com`**. Even if both companies do great work, the customer is far more likely to trust (and hire) the business that looks like an established operation instead of a side hustle.*
