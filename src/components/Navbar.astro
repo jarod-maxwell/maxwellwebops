@@ -13,7 +13,24 @@ const navLinks = [
 <header class="site-header">
   <div class="container header-inner">
     <a href="/" class="brand">
-      <span class="brand-mark" aria-hidden="true">MWO</span>
+      <svg
+      class="brand-mark"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 64 64"
+      width="32"
+      height="32"
+    >
+      <circle cx="32" cy="32" r="30" fill="#1d4ed8" />
+      <path
+        d="M15 42V22l8.5 12L32 22l8.5 12L49 22v20"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="5.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
       <span class="brand-name">Maxwell Web Ops</span>
     </a>
 
@@ -74,17 +91,10 @@ const navLinks = [
   }
 
   .brand-mark {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background-color: var(--color-primary);
-    color: #ffffff;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    padding: 0.25rem 0.5rem;
-    border-radius: 0.375rem;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  display: block;
   }
 
   .nav-list {
