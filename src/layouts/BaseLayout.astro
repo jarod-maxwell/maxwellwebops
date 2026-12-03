@@ -40,6 +40,14 @@ const schema = {
       name: 'Indiana',
     },
   },
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '09:00',
+      closes: '17:00',
+    },
+  ],
   description:
     'Web hosting, domain administration, Google Workspace setup, local directory management, and data hygiene for small businesses in Fort Wayne, Indiana.',
 };
